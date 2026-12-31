@@ -1,0 +1,120 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "此私钥已经配置"
+        },
+        "error": {
+            "invalid_uid": "非法的私钥"
+        },
+        "step": {
+            "user": {
+                "data": {
+                    "uid": "巴法云私钥"
+                },
+                "title": "巴法云用户"
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "title": "操作",
+                "menu_options": {
+                    "create_sync": "同步实体",
+                    "modify_sync": "编辑同步",
+                    "destroy_sync": "删除同步"
+                }
+            },
+            "create_sync": {
+                "title": "同步实体",
+                "description": "先选择同步分类，再从下方列表选择实体；切换分类后点击「下一步」会刷新实体列表。",
+                "data": {
+                    "category": "同步分类",
+                    "select": "同步条目"
+                }
+            },
+            "modify_sync": {
+                "title": "编辑同步",
+                "description": "先选择同步分类，再从下方列表选择已有同步；切换分类后点击「下一步」会刷新列表。",
+                "data": {
+                    "category": "同步分类",
+                    "select": "同步条目"
+                }
+            },
+            "sync_config_sensor": {
+                "title": "配置",
+                "description": "将此区域下的环境传感器打包同步至巴法云，可通过语音助手查询。\n各语音平台对传感器支持不尽相同：\n小爱同学仅支持温度和湿度传感器；\n天猫精灵支持温度/湿度/光照和 PM2.5 传感器；\n小度支持温度/湿度/PM2.5 和二氧化碳传感器。\n具体请参考巴法云文档。",
+                "data": {
+                    "name": "名称",
+                    "temperature": "选择温度传感器",
+                    "humidity": "选择湿度传感器",
+                    "illuminance": "选择光照传感器",
+                    "pm25": "选择 PM2.5 传感器"
+                }
+            },
+            "sync_config_binary_sensor": {
+                "title": "配置",
+                "description": "将二元传感器同步至巴法云，可通过语音助手查询其状态。",
+                "data": {
+                    "name": "名称"
+                }
+            },
+            "sync_config_climate": {
+                "title": "配置",
+                "description": "将空调设备同步至巴法云，可通过语音助手打开/关闭/设定模式/设定温度/设定风速/设定扫风模式。\n当前巴法云仅支持通过小爱同学设定风速和扫风模式。\n可分别设置六个风速档以及左右/上下扫风模式对应的 HASS 中的值。",
+                "data": {
+                    "name": "名称",
+                    "fan_speed_0_value": "自动风速",
+                    "fan_speed_1_value": "一档风速",
+                    "fan_speed_2_value": "二档风速",
+                    "fan_speed_3_value": "三档风速",
+                    "fan_speed_4_value": "四档风速",
+                    "fan_speed_5_value": "五档风速",
+                    "swing_off_value": "关闭扫风",
+                    "swing_horizontal_value": "左右扫风",
+                    "swing_vertical_value": "上下扫风",
+                    "swing_both_value": "左右且上下扫风"
+                }
+            },
+            "sync_config_cover": {
+                "title": "配置",
+                "description": "将卷帘设备同步至巴法云，可通过语音助手打开/关闭/停止/设定位置。",
+                "data": {
+                    "name": "名称"
+                }
+            },
+            "sync_config_fan": {
+                "title": "配置",
+                "description": "将风扇设备同步至巴法云，可通过语音助手打开/关闭/调节风速/开关摇头。",
+                "data": {
+                    "name": "名称"
+                }
+            },
+            "sync_config_light": {
+                "title": "配置",
+                "description": "将灯设备同步至巴法云，可通过语音助手打开/关闭/调节亮度/调节色温/调节颜色。",
+                "data": {
+                    "name": "名称"
+                }
+            },
+            "sync_config_switch": {
+                "title": "配置",
+                "description": "将此设备同步至巴法云，可通过语音助手打开/关闭。",
+                "data": {
+                    "name": "名称"
+                }
+            },
+            "destroy_sync": {
+                "title": "删除同步",
+                "description": "先选择同步分类，再从下方列表选择要删除的同步（可多选）；切换分类后点击「下一步」会刷新列表。",
+                "data": {
+                    "category": "同步分类",
+                    "select": "同步条目"
+                }
+            }
+        },
+        "error": {
+            "select_required": "请先选择一个条目，或切换分类以刷新列表。"
+        }
+    }
+}
